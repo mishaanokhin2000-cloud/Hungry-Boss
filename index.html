@@ -1,0 +1,908 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content"
+    />
+    <title>Голодный Босс — кафе и доставка в Нижневартовске</title>
+    <meta
+      name="description"
+      content="Шаурма, бургеры и мясо на углях в Нижневартовске. Меню кафе «Голодный Босс» на Ханты-Мансийской, 16."
+    />
+    <meta name="theme-color" content="#183fd6" />
+    <link rel="icon" href="./assets/p20-DKmbrJPT.webp" />
+    <script type="module" crossorigin src="./assets/index-DR3qVvmr.js"></script>
+    <link rel="stylesheet" crossorigin href="./index-BabKG-6J.css">
+  </head>
+  <body>
+    <main>
+      <section id="top">
+        <header>
+          <a href="#top" class="brand"
+            ><img src="./assets/p20-DKmbrJPT.webp" alt="" /><b>ГОЛОДНЫЙ<br />БОСС</b></a
+          >
+          <button
+            type="button"
+            class="nav-toggle"
+            aria-label="Открыть навигацию"
+            aria-controls="sections"
+            aria-expanded="false"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M3 6h18" />
+              <path d="M3 12h18" />
+              <path d="M3 18h18" />
+            </svg>
+          </button>
+          <nav id="sections" aria-label="Разделы сайта">
+            <a href="#menu">Меню</a><a href="#sets">Комбо</a
+            ><a href="#shipping">Доставка</a><a href="#reviews">Отзывы</a
+            ><a href="#contacts">Контакты</a>
+          </nav>
+          <button id="bag" class="btn" aria-haspopup="dialog">
+            <i data-icon="bag"></i> Корзина <span id="count">0</span>
+          </button>
+        </header>
+        <div class="poster">
+          <div class="copy">
+            <a class="city" href="#contacts"
+              ><i data-icon="pin"></i> Нижневартовск</a
+            >
+            <h1><span>Голодный</span><span>Босс</span></h1>
+            <p>Шаурма, бургеры и мясо на углях</p>
+            <a href="#menu" class="btn yellow">Смотреть меню</a>
+          </div>
+          <div class="visual">
+            <div class="visual-enter">
+              <div class="shade"></div>
+              <div class="stage">
+                <div class="hero-food"></div>
+                <svg class="marks" viewBox="0 0 124 94" aria-hidden="true">
+                  <path
+                    d="M56 59L20 21M46 81L6 78M87 52L88 8"
+                    stroke="currentColor"
+                    fill="none"
+                    stroke-width="10"
+                    stroke-linecap="round"
+                  />
+                </svg>
+                <button class="tag" aria-label="Добавить блюдо">
+                  <span></span>
+                </button>
+              </div>
+            </div>
+          </div>
+          <div class="pager">
+            <div class="scribble">
+              <svg viewBox="0 0 106 64" aria-hidden="true">
+                <path
+                  d="M101 51C59 63 18 47 12 7 M4 31Q6 16 12 6L34 22"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="3.2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                /></svg
+              ><button class="dish-name" aria-live="polite"></button>
+            </div>
+            <button
+              class="round prev"
+              data-icon="arrow"
+              aria-label="Предыдущее блюдо"
+            ></button
+            ><button
+              class="round next"
+              data-icon="arrow"
+              aria-label="Следующее блюдо"
+            ></button>
+          </div>
+        </div>
+        <div class="checks"></div>
+      </section>
+      <section id="menu" class="pad">
+        <div class="title-row">
+          <h2>Меню</h2>
+          <label class="searchbar"
+            ><i data-icon="search"></i
+            ><input
+              id="find"
+              type="search"
+              placeholder="Поиск по меню"
+              aria-label="Поиск по меню"
+          /></label>
+        </div>
+        <div class="tabs"></div>
+        <div class="bonus" hidden>
+          К любому мясу на углях — 100 г свежих овощей в подарок.
+        </div>
+        <div class="cards"></div>
+      </section>
+      <section id="sets" class="pad">
+        <div class="set-left">
+          <h2>Комбо<br />от Босса</h2>
+          <div class="big-set"></div>
+        </div>
+        <div class="set-list"></div>
+      </section>
+      <section id="shipping" class="pad">
+        <div>
+          <h2>Как забрать<br />заказ?</h2>
+          <div class="methods">
+            <button aria-pressed="true">Доставка</button
+            ><button aria-pressed="false">Самовывоз</button>
+          </div>
+          <div id="conditions"></div>
+          <a class="btn yellow" href="#menu">Выбрать блюда</a>
+        </div>
+        <div class="package">
+          <div
+            class="box"
+            tabindex="0"
+            role="group"
+            aria-label="Трёхмерная упаковка. Вращайте пальцем, мышью или стрелками"
+          ></div>
+        </div>
+      </section>
+      <section id="reviews" class="pad">
+        <div class="title-row">
+          <h2>Говорят гости</h2>
+          <a
+            href="https://2gis.ru/nizhnevartovsk/firm/70000001111538629/tab/reviews"
+            target="_blank"
+            rel="noopener"
+            class="rating"
+            ><b>★ 4,9</b> 146 оценок в 2ГИС</a
+          >
+        </div>
+        <div class="quotes">
+          <blockquote>
+            Сочный, свежий, яркий вкус, лучшие бургеры в Нижневартовске!<cite
+              >Ирина Шостак</cite
+            >
+          </blockquote>
+          <blockquote>
+            Всё было очень вкусно! Доставка быстрая, блюда приехали горячими,
+            сочными 😍 Рекомендую 👍🏻<cite>Arina Sayanova</cite>
+          </blockquote>
+          <blockquote>
+            Повары профессионалы своего дела, отдельно удивил цезарь)<cite
+              >Илья Евстигнеев</cite
+            >
+          </blockquote>
+        </div>
+      </section>
+      <section id="contacts" class="pad">
+        <div class="checks"></div>
+        <div class="location">
+          <div>
+            <h2>В гости<br />к Боссу</h2>
+            <p>
+              Нижневартовск, Ханты-Мансийская, 16<br />Ежедневно с 10:00 до
+              23:00
+            </p>
+            <a class="tel" href="tel:+73466225666">+7 (3466) 22-56-66</a>
+            <div class="actions">
+              <a
+                class="btn yellow"
+                href="https://2gis.ru/nizhnevartovsk/firm/70000001111538629"
+                target="_blank"
+                rel="noopener"
+                >Открыть в 2ГИС</a
+              >
+              <a
+                class="btn outline"
+                href="https://t.me/golodboss"
+                target="_blank"
+                rel="noopener"
+                ><svg
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    fill-rule="evenodd"
+                    d="M24 12A12 12 0 1 1 0 12a12 12 0 1 1 24 0ZM5.45 11.46 17.8 6.62c.88-.33 1.25.12 1.1 1.04l-2.06 10.1c-.14.75-.67.95-1.29.54l-4.62-3.39c-.47-.35-.5-.65-.07-1.05l5.08-4.69c.25-.23.09-.4-.18-.23L9.1 13.1c-.5.3-.91.34-1.44.17l-2.31-.72c-.78-.24-.73-.76.1-1.09Z"
+                  />
+                </svg>
+                Telegram</a
+              >
+            </div>
+          </div>
+          <div class="map">
+            <a
+              href="https://2gis.ru/nizhnevartovsk/firm/70000001111538629"
+              target="_blank"
+              rel="noopener"
+              ><img src="./assets/p20-DKmbrJPT.webp" alt="" />Открыть карту 2ГИС</a
+            >
+          </div>
+        </div>
+        <footer>
+          <span>Голодный Босс · Нижневартовск</span
+          ><small
+            >Демоверсия. Фотографии иллюстративные, цены уточняйте в
+            кафе.</small
+          ><button type="button" class="legal-link" data-doc="privacy">
+            Политика конфиденциальности</button
+          ><a href="#top">Наверх <i data-icon="arrow"></i></a>
+        </footer>
+      </section>
+    </main>
+    <button class="btn" id="quick" hidden></button>
+    <div role="status" id="notice"></div>
+    <dialog id="basket" aria-labelledby="checkoutTitle">
+      <div class="checkout-head">
+        <div class="bar">
+          <button id="previous" type="button" aria-label="Назад" hidden>
+            ←
+          </button>
+          <img class="chef" src="./assets/p20-DKmbrJPT.webp" width="50" alt="" />
+          <h2 tabindex="-1" id="checkoutTitle" autofocus>Корзина</h2>
+          <span id="stepCount">Шаг 1 из 3</span>
+          <button type="button" aria-label="Закрыть" data-close>×</button>
+        </div>
+        <div class="progress" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+      <div class="checkout-step" id="contents">
+        <div id="emptyCart">
+          <p>В корзине пока пусто</p>
+          <button class="pay" type="button" id="chooseFood">
+            Смотреть меню
+          </button>
+        </div>
+        <div id="filledCart" hidden>
+          <ul id="items" aria-label="Состав заказа"></ul>
+          <template id="cartRow">
+            <li class="item">
+              <div class="food-preview" aria-hidden="true"></div>
+              <div class="item-info"><strong></strong><small></small></div>
+              <div class="quantity">
+                <button type="button" data-action="minus">−</button>
+                <span></span>
+                <button type="button" data-action="plus">+</button>
+              </div>
+              <b></b>
+              <button
+                type="button"
+                data-action="remove"
+                title="Удалить позицию"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M4 6h16M9 6V3h6v3m-9 0 1 15h10l1-15M10 10v7m4-7v7" />
+                </svg>
+              </button>
+            </li>
+          </template>
+          <form id="promoForm" autocomplete="off">
+            <div class="promoRow">
+              <label for="promo">Промокод</label>
+              <input
+                id="promo"
+                maxlength="24"
+                placeholder="Например, БОСС10"
+                aria-describedby="promoHint"
+              />
+              <button type="submit" class="secondary">Применить</button>
+            </div>
+            <p id="promoHint" role="status"></p>
+          </form>
+          <div id="subtotal" aria-live="polite">
+            <div class="cost"><span>Товары:</span><b data-goods></b></div>
+            <div class="cost sale" hidden>
+              <span>Скидка по промокоду</span><b data-discount></b>
+            </div>
+            <div class="cost" hidden>
+              <span>Со скидкой:</span><b id="net"></b>
+            </div>
+          </div>
+          <button id="buy" class="pay" type="button">Далее к оформлению</button>
+        </div>
+      </div>
+      <form
+        class="checkout-step"
+        id="order"
+        hidden
+        autocomplete="off"
+        novalidate
+      >
+        <div class="pair modes" role="group" aria-label="Способ получения">
+          <button type="button" aria-pressed="true" aria-controls="delivery">
+            Доставка
+          </button>
+          <button type="button" aria-pressed="false" aria-controls="pickup">
+            Самовывоз
+          </button>
+        </div>
+        <fieldset id="delivery">
+          <div class="address-label">
+            <label for="street">Улица и дом</label><span>Нижневартовск</span>
+          </div>
+          <div class="address-search">
+            <input
+              id="street"
+              placeholder="Например, Мира, 10"
+              maxlength="160"
+              required
+              aria-describedby="streetError"
+            />
+            <button
+              type="button"
+              id="locate"
+              class="secondary"
+              aria-expanded="false"
+            >
+              На карте
+            </button>
+            <button type="button" id="geo" class="secondary">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                aria-hidden="true"
+              >
+                <circle cx="12" cy="12" r="8" />
+                <circle cx="12" cy="12" r="3" />
+                <path d="M12 1v3m0 16v3M1 12h3m16 0h3" /></svg
+              >Моё местоположение
+            </button>
+          </div>
+          <div class="field-error" id="streetError"></div>
+          <div id="ymap" hidden></div>
+          <iframe
+            hidden
+            referrerpolicy="no-referrer"
+            title="Адрес доставки в Яндекс Картах"
+          ></iframe>
+          <div class="hint" id="mapHint" role="status"></div>
+          <a
+            hidden
+            id="openMap"
+            class="legal-link"
+            target="_blank"
+            rel="noopener noreferrer"
+            >Открыть в Яндекс Картах</a
+          >
+          <p class="hint">
+            Для показа точки адрес или координаты передаются Яндекс Картам.
+            Можно продолжить без карты.
+          </p>
+          <div id="entry">
+            <label
+              >Подъезд<input id="entrance" maxlength="12" placeholder="2"
+            /></label>
+            <label
+              >Квартира<input id="flat" maxlength="12" placeholder="42"
+            /></label>
+            <label
+              >Этаж<input id="floorNum" maxlength="6" placeholder="5"
+            /></label>
+            <label
+              >Домофон<input id="bell" maxlength="20" placeholder="42К"
+            /></label>
+          </div>
+          <div class="pair rates" role="group" aria-label="Тариф доставки">
+            <button type="button" aria-pressed="true">
+              Стандарт <span>50–65 мин</span><b>200 ₽</b>
+            </button>
+            <button type="button" aria-pressed="false">
+              Приоритет <span>45–60 мин</span><b>300 ₽</b>
+            </button>
+          </div>
+        </fieldset>
+        <fieldset id="pickup" hidden disabled>
+          <div class="paper point-card">
+            <i data-icon="pin"></i>
+            <div>
+              <strong id="shopAddress"
+                >Нижневартовск, Ханты-Мансийская, 16</strong
+              >
+              <p>Голодный Босс · ежедневно с 10:00 до 23:00</p>
+              <p>Приготовим примерно за 20–30 минут</p>
+            </div>
+          </div>
+          <div class="pair packs" role="group" aria-label="Как подать заказ">
+            <button type="button" class="choice pack" aria-pressed="true">
+              <svg viewBox="0 0 160 110" aria-hidden="true">
+                <ellipse cx="80" cy="96" rx="63" ry="7" fill="#061a22" />
+                <path
+                  d="M66 33V19a15 15 0 0 1 30 0v14"
+                  fill="none"
+                  stroke="#f8d49a"
+                  stroke-width="5"
+                />
+                <path d="M43 27h76l7 66H36z" fill="#d9a569" />
+                <path d="M43 27h64l4 66H36z" fill="#f3ce91" />
+                <path
+                  d="M70 46l5 11 12 4-12 5-5 11-5-11-11-5 11-4z"
+                  fill="#12363d"
+                />
+                <path d="M96 52h38l-5 45h-27z" fill="#23616b" />
+                <path d="M94 51h42" stroke="#fff1d2" stroke-width="6" />
+                <path d="M100 70h31" stroke="#f2ca84" stroke-width="8" /></svg
+              >В пакете
+            </button>
+            <button type="button" class="choice pack" aria-pressed="false">
+              <svg viewBox="0 0 160 110" aria-hidden="true">
+                <rect
+                  x="7"
+                  y="15"
+                  width="146"
+                  height="84"
+                  rx="17"
+                  fill="#c69355"
+                />
+                <rect
+                  x="10"
+                  y="12"
+                  width="140"
+                  height="82"
+                  rx="16"
+                  fill="#f5d49c"
+                />
+                <rect
+                  x="18"
+                  y="20"
+                  width="124"
+                  height="66"
+                  rx="10"
+                  fill="#20505a"
+                />
+                <circle cx="78" cy="55" r="28" fill="#85a348" />
+                <circle cx="78" cy="53" r="25" fill="#e29a48" />
+                <path
+                  d="M67 42l4 1m11-6l3 2m4 10l-4 2m-11 5l2 3m11 7l4-1"
+                  stroke="#fff0bd"
+                  stroke-width="3"
+                />
+                <circle cx="120" cy="39" r="14" fill="#fff1db" />
+                <circle cx="120" cy="39" r="10" fill="#863430" />
+                <path
+                  d="M30 59l-4-22m12 22V31m6 27l4-21"
+                  stroke="#ffd573"
+                  stroke-width="5"
+                />
+                <path d="M24 50h26l-4 26H28z" fill="#d78941" /></svg
+              >На подносе
+            </button>
+          </div>
+        </fieldset>
+        <div class="contacts-row">
+          <div>
+            <label for="customer">Имя</label
+            ><input
+              id="customer"
+              required
+              maxlength="60"
+              placeholder="Как к вам обращаться?"
+              aria-describedby="customerError"
+            />
+            <div class="field-error" id="customerError"></div>
+          </div>
+          <div>
+            <label for="contact">Телефон</label
+            ><input
+              id="contact"
+              type="tel"
+              inputmode="tel"
+              required
+              placeholder="+7 (___) ___-__-__"
+              aria-describedby="contactError"
+            />
+            <div class="field-error" id="contactError"></div>
+          </div>
+        </div>
+        <label for="courier"
+          >Комментарий к заказу <span class="hint">необязательно</span></label
+        >
+        <textarea
+          id="courier"
+          rows="2"
+          placeholder="Например, позвоните перед приездом"
+          maxlength="350"
+        ></textarea>
+        <button class="pay" type="submit">Перейти к оплате</button>
+        <p class="demo">
+          Демоверсия. Используйте вымышленные данные.
+          <button type="button" class="legal-link" data-doc="privacy">
+            Политика конфиденциальности
+          </button>
+        </p>
+      </form>
+      <form class="checkout-step" id="payment" hidden autocomplete="off">
+        <div class="paper summary">
+          <div>
+            <strong id="method"></strong>
+            <p id="where"></p>
+            <p id="who"></p>
+            <p id="commentSummary"></p>
+          </div>
+          <button class="legal-link" type="button" id="editStreet">
+            Изменить
+          </button>
+        </div>
+        <fieldset class="payment-methods">
+          <legend>Способ оплаты</legend>
+          <div class="payment-grid">
+            <label
+              ><input type="radio" name="payment" value="card" checked /><span
+                >Картой онлайн</span
+              ></label
+            >
+            <label
+              ><input type="radio" name="payment" value="sbp" /><span
+                >СБП</span
+              ></label
+            >
+            <label
+              ><input type="radio" name="payment" value="upon" /><span
+                >При получении</span
+              ></label
+            >
+          </div>
+        </fieldset>
+        <div class="bill">
+          <div class="cost"><span>Товары:</span><b data-goods></b></div>
+          <div class="cost sale" hidden>
+            <span>Скидка по промокоду</span><b data-discount></b>
+          </div>
+          <div class="cost">
+            <span id="feeLabel">Доставка</span><b id="fee"></b>
+          </div>
+          <div class="cost sum">
+            <strong>Итого:</strong><strong id="grand"></strong>
+          </div>
+        </div>
+        <div class="permissions">
+          <label
+            ><input
+              type="checkbox"
+              id="consent"
+              autocomplete="off"
+              required
+            />Даю согласие на обработку персональных данных для оформления
+            заказа</label
+          >
+          <div class="legal-links">
+            <button type="button" class="legal-link" data-doc="terms">
+              Текст согласия
+            </button>
+            <button type="button" class="legal-link" data-doc="privacy">
+              Политика конфиденциальности
+            </button>
+          </div>
+          <div class="optional-news">
+            <label
+              ><input type="checkbox" id="news" autocomplete="off" />Согласен
+              получать новости и акции</label
+            >
+            <button type="button" class="legal-link" data-doc="marketing">
+              Об SMS-рассылке
+            </button>
+          </div>
+          <p>
+            Нажимая кнопку, вы принимаете условия
+            <button type="button" class="legal-link" data-doc="offer">
+              Публичной оферты
+            </button>
+            и ознакомлены с
+            <button type="button" class="legal-link" data-doc="returns">
+              порядком возврата
+            </button>
+          </p>
+        </div>
+        <button type="submit" class="pay" id="checkout" disabled></button>
+        <div class="demo">
+          <p>Демоверсия. Используйте вымышленные данные.</p>
+          <p>Заказ не отправляется, деньги не списываются.</p>
+          <p id="seller">
+            Продавец · ИП/ООО [наименование] · ИНН [номер] · ОГРН/ОГРНИП [номер]
+          </p>
+        </div>
+      </form>
+      <div class="checkout-step" id="receipt" hidden>
+        <div class="receipt-head">
+          <div class="status-mark" aria-hidden="true">
+            <svg
+              viewBox="0 0 24 24"
+              width="28"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.3"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m5 12 4 4 10-10" />
+            </svg>
+          </div>
+          <div>
+            <strong id="orderNumber"></strong>
+            <p>Принят в работу</p>
+          </div>
+        </div>
+        <div class="paper">
+          <strong id="eta"></strong>
+          <p id="receiptMethod"></p>
+          <p id="receiptAddress"></p>
+          <p id="receiptContact"></p>
+          <p id="receiptComment"></p>
+        </div>
+        <h3>Состав заказа</h3>
+        <ul id="receiptItems"></ul>
+        <div class="bill">
+          <div class="cost sale" hidden>
+            <span>Скидка по промокоду</span><b data-discount></b>
+          </div>
+          <div class="cost"><span>Доставка</span><b id="receiptFee"></b></div>
+          <div class="cost sum">
+            <strong>Итого:</strong><strong id="receiptTotal"></strong>
+          </div>
+        </div>
+        <p id="receiptPayment"></p>
+        <p class="hint">
+          Демо · Образец подтверждения заключения договора. Договор не заключён,
+          заказ не передан в кафе, деньги не списаны.
+        </p>
+        <div class="receipt-links">
+          <button type="button" class="legal-link" id="saveReceipt">
+            Скачать подтверждение
+          </button>
+          <button type="button" class="legal-link" data-doc="returns">
+            Порядок возврата
+          </button>
+        </div>
+        <button class="pay" type="button" data-close>Закрыть</button>
+      </div>
+    </dialog>
+    <dialog id="privacy" class="document" aria-labelledby="privacy-title">
+      <aside>
+        <h2 id="privacy-title">Политика конфиденциальности</h2>
+        <button type="button" aria-label="Закрыть" data-close>×</button>
+      </aside>
+      <div class="copy-doc">
+        <p>
+          Демоверсия кафе «Голодный Босс». Используйте вымышленные данные.
+          Оператор при запуске сервиса — ИП/ООО [наименование или ФИО] · ИНН
+          [номер] · ОГРН/ОГРНИП [номер] · [адрес] · [электронная почта и
+          телефон].
+        </p>
+        <h3>Оформление заказа</h3>
+        <p>
+          Форма проверяет и отображает имя, телефон, состав заказа, выбранный
+          способ оплаты, комментарий и, при доставке, адрес, координаты и детали
+          подъезда. В демоверсии эти сведения нужны для пробного оформления.
+          Форма не отправляет заказ в кафе, не принимает реквизиты карты и не
+          оформляет подписку.
+        </p>
+        <p>
+          При закрытии окна оформления сайт очищает поля, итоговую сводку и
+          отметки согласий. Копия подтверждения сохраняется на вашем устройстве
+          только при нажатии «Скачать подтверждение». Удалить её можно в папке
+          загрузок.
+        </p>
+        <h3>Хранение корзины</h3>
+        <p>
+          Сайт сохраняет названия блюд, добавки, цены и количество в локальном
+          хранилище браузера. Они доступны при следующем визите до удаления
+          позиции, закрытия подтверждения или очистки данных сайта. Контакты и
+          адрес в хранилище не записываются.
+        </p>
+        <h3>Карты и другие сервисы</h3>
+        <p>
+          Карта в контактах загружается с серверов Яндекса. При загрузке виджета
+          Яндекс получает технические данные соединения. В оформлении «На карте»
+          передаёт Яндексу введённый адрес или координаты. «Моё местоположение»
+          запрашивает координаты с разрешения браузера и передаёт их для показа
+          карты. Адрес можно ввести вручную без карты.
+        </p>
+        <p>
+          После перехода в 2ГИС, Яндекс Карты или Telegram действуют правила
+          соответствующего сервиса. Закрытие формы не удаляет уже сделанные
+          запросы. Разрешение на геолокацию можно отозвать в настройках
+          браузера.
+        </p>
+        <h3>Ваши права</h3>
+        <p>
+          Для запроса сведений об обработке, уточнения данных, прекращения
+          обработки или отзыва согласия предусмотрен контакт оператора [адрес
+          для обращений]. Действия оператора можно обжаловать в Роскомнадзоре
+          или суде.
+        </p>
+      </div>
+      <button type="button" class="pay" data-close>Закрыть</button>
+    </dialog>
+    <dialog id="terms" class="document" aria-labelledby="terms-title">
+      <aside>
+        <h2 id="terms-title">Согласие на обработку персональных данных</h2>
+        <button type="button" aria-label="Закрыть" data-close>×</button>
+      </aside>
+      <div class="copy-doc">
+        <p>
+          Образец для демоверсии. Оператор — ИП/ООО [наименование или ФИО] · ИНН
+          [номер] · ОГРН/ОГРНИП [номер] · [адрес] · [электронная почта и
+          телефон].
+        </p>
+        <p>
+          Я разрешаю оператору обработать мои данные для оформления одного
+          заказа, связи по нему и передачи выбранным способом. Для самовывоза
+          это имя, телефон, состав заказа, способ оплаты и указанный мной
+          комментарий. Для доставки дополнительно используются адрес, подъезд,
+          квартира, этаж, домофон и выбранные координаты, если они указаны.
+        </p>
+        <p>
+          В этом примере данные автоматически собираются в форме, проверяются,
+          используются для расчёта и показа подтверждения и удаляются из формы
+          при закрытии. Заказ не передаётся исполнителю. Запрос карты
+          выполняется по моей отдельной команде. Я могу обойтись без карты.
+        </p>
+        <p>
+          Согласие действует на одно пробное оформление до закрытия окна. До
+          подтверждения я могу снять отметку или закрыть форму. Для обращений и
+          отзыва согласия у оператора — [адрес электронной почты]. В согласие не
+          входит получение рекламы.
+        </p>
+      </div>
+      <button type="button" class="pay" data-close>Закрыть</button>
+    </dialog>
+    <dialog id="marketing" class="document" aria-labelledby="marketing-title">
+      <aside>
+        <h2 id="marketing-title">Согласие на SMS-рассылку</h2>
+        <button type="button" aria-label="Закрыть" data-close>×</button>
+      </aside>
+      <div class="copy-doc">
+        <p>Демоверсия. Подписка не создаётся, сообщения не отправляются.</p>
+        <p>
+          Отправитель — ИП/ООО [наименование или ФИО] · ИНН [номер] ·
+          ОГРН/ОГРНИП [номер] · [адрес] · [электронная почта и телефон].
+        </p>
+        <p>
+          По желанию я разрешаю получать рекламные SMS о новостях и акциях
+          «Голодного Босса» на номер из заказа. Согласие на рекламу добровольно
+          и не влияет на заказ, цену и доставку.
+        </p>
+        <p>
+          В демоверсии снять отметку можно до подтверждения. При закрытии окна
+          отметка сбрасывается. Для отказа от SMS в рабочем сервисе — [контакт
+          для отписки].
+        </p>
+      </div>
+      <button type="button" class="pay" data-close>Закрыть</button>
+    </dialog>
+    <dialog id="offer" class="document" aria-labelledby="offer-title">
+      <aside>
+        <h2 id="offer-title">Публичная оферта</h2>
+        <button type="button" aria-label="Закрыть" data-close>×</button>
+      </aside>
+      <div class="copy-doc">
+        <p>
+          Образец для демоверсии. Это демонстрация условий будущего сервиса.
+          Заказ не передаётся в кафе, договор не заключается и оплата не
+          проводится.
+        </p>
+        <h3>Продавец и исполнитель</h3>
+        <p>
+          ИП/ООО [наименование или ФИО] · ИНН [номер] · ОГРН/ОГРНИП [номер] ·
+          [адрес] · [электронная почта и телефон].
+        </p>
+        <h3>Предмет заказа</h3>
+        <p>
+          Кафе «Голодный Босс» готовит выбранные блюда для самовывоза или
+          доставки в Нижневартовске. Названия, добавки, количество и цены в
+          рублях указаны в корзине. Применённая скидка, способ получения,
+          стоимость доставки и общая сумма показаны до подтверждения заказа.
+        </p>
+        <h3>Получение и оплата</h3>
+        <p>
+          Самовывоз бесплатный, ежедневно с 10:00 до 23:00 по адресу г.
+          Нижневартовск, Ханты-Мансийская, 16. Примерное время приготовления —
+          20–30 минут. Стандартная доставка по указанному адресу занимает
+          ориентировочно 50–65 минут и стоит 200 ₽, приоритетная — 45–60 минут и
+          300 ₽.
+        </p>
+        <p>
+          Доступны оплата картой онлайн, через СБП и при получении. Пробный
+          промокод БОСС10 даёт скидку 10% на товары с округлением скидки до
+          целого рубля. Доставка оплачивается без скидки.
+        </p>
+        <h3>Оформление и обращения</h3>
+        <p>
+          Кнопка «Оплатить» или «Оформить заказ» показывает пример принятия
+          условий и подтверждения с номером заказа. Его можно скачать на
+          следующем экране. Для изменения заказа, отказа, возврата или претензий
+          — [телефон, адрес и электронная почта продавца].
+        </p>
+        <button type="button" class="legal-link" data-doc="returns">
+          Порядок возврата
+        </button>
+      </div>
+      <button type="button" class="pay" data-close>Закрыть</button>
+    </dialog>
+    <dialog id="returns" class="document" aria-labelledby="returns-title">
+      <aside>
+        <h2 id="returns-title">Порядок возврата и отказа</h2>
+        <button type="button" aria-label="Закрыть" data-close>×</button>
+      </aside>
+      <div class="copy-doc">
+        <p>
+          Образец для демоверсии. Списаний нет. Чтобы отменить пробное
+          оформление, закройте окно.
+        </p>
+        <h3>Как обратиться</h3>
+        <p>
+          Сообщите продавцу о проблеме и своём требовании по [телефону], на
+          [электронную почту] или письменно по [адресу приёма претензий и
+          возвратов]. Для поиска заказа укажите номер из подтверждения или
+          контакт из заказа. Фотографии могут помочь при проверке. При сомнении
+          в безопасности блюда не употребляйте его.
+        </p>
+        <h3>Услуга общественного питания</h3>
+        <p>
+          От исполнения договора об оказании услуги можно отказаться в любое
+          время с оплатой фактически понесённых исполнителем расходов, связанных
+          с исполнением этого договора (ст. 32 Закона о защите прав
+          потребителей).
+        </p>
+        <p>
+          При недостатках услуги можно, в частности, потребовать устранить
+          недостатки, соразмерно снизить цену или приготовить блюдо заново. При
+          существенном недостатке или неустранении недостатков в установленный
+          срок возможен отказ от договора с возмещением убытков (ст. 29).
+        </p>
+        <h3>Если товар продан дистанционно</h3>
+        <p>
+          По ст. 26.1 от товара надлежащего качества можно отказаться до
+          передачи, а после неё — в течение 7 дней. Если письменной информации о
+          порядке и сроках возврата при доставке не было, срок составляет 3
+          месяца. Сохраните товарный вид и потребительские свойства. Покупку
+          можно подтвердить и без чека. Исключение — товар с индивидуально
+          определёнными свойствами, которым может пользоваться только конкретный
+          покупатель.
+        </p>
+        <p>
+          Вернуть товар можно лично или подходящим способом доставки,
+          позволяющим проверить его состояние, по [адресу возврата]. При таком
+          отказе деньги возвращаются не позднее 10 дней с момента требования за
+          вычетом расходов продавца на доставку возвращаемого товара от
+          покупателя. При недостатках товара применяются ст. 18–24 Закона о
+          защите прав потребителей.
+        </p>
+      </div>
+      <button type="button" class="pay" data-close>Закрыть</button>
+    </dialog>
+    <dialog id="opts" aria-labelledby="dishTitle">
+      <form>
+        <aside>
+          <h2 id="dishTitle"></h2>
+          <button
+            type="button"
+            aria-label="Закрыть"
+            onclick="this.closest('dialog').close()"
+          >
+            ×
+          </button>
+        </aside>
+        <div id="options"></div>
+        <button type="submit"></button>
+      </form>
+    </dialog>
+  </body>
+</html>
